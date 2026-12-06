@@ -1,0 +1,70 @@
+:root {
+  --bg: #354961;
+  --fg: #d5e9f6;
+  --dim: #9b7da3;
+  --border: 1px solid #bc8dbe;
+  --font-mono: '0xProto', Courier, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-mono);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 680px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.prompt {
+  font-size: 1rem;
+  font-weight: normal;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.prompt .user { color: var(--fg); }
+.prompt .host { color: var(--dim); }
+.prompt .cmd { color: var(--fg); font-weight: bold; }
+
+.window {
+  background-color: #1d2631;
+  border: var(--border);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.window p {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.window a {
+  color: var(--fg);
+  text-decoration: underline;
+}
+
+.window a:hover {
+  background-color: var(--fg);
+  color: var(--bg);
+}
+
+.quote {
+  margin-top: 16px;
+  padding-left: 12px;
+  border-left: 2px solid var(--fg);
+  color: #d5e9f6;
+}
+
+.quote .author {
+  color: var(--dim);
+}
