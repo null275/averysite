@@ -1,9 +1,27 @@
+/* Catppuccin Mocha, tuned for contrast */
 :root {
-  --bg: #354961;
-  --fg: #d5e9f6;
-  --dim: #9b7da3;
-  --border: 1px solid #bc8dbe;
-  --font-mono: '0xProto', Courier, monospace;
+  --crust: #11111b;
+  --mantle: #181825;
+  --base: #1e1e2e;
+  --surface0: #313244;
+  --surface1: #45475a;
+  --surface2: #585b70;
+  --overlay2: #9399b2;
+  --subtext1: #bac2de;
+  --text: #cdd6f4;
+
+  --mauve: #cba6f7;
+  --pink: #f5c2e7;
+  --green: #a6e3a1;
+  --blue: #89b4fa;
+  --lavender: #b4befe;
+  --peach: #fab387;
+
+  --bg: var(--base);
+  --fg: var(--text);
+  --dim: var(--subtext1);
+  --border: 2px solid var(--mauve);
+  --font-mono: '0xProto', 'JetBrains Mono', ui-monospace, Courier, monospace;
 }
 
 * {
@@ -19,6 +37,11 @@ body {
   min-height: 100vh;
 }
 
+::selection {
+  background: var(--mauve);
+  color: var(--crust);
+}
+
 .container {
   max-width: 680px;
   margin: 40px auto;
@@ -30,41 +53,46 @@ body {
   font-weight: normal;
   margin-top: 24px;
   margin-bottom: 8px;
+  color: var(--overlay2);
 }
 
-.prompt .user { color: var(--fg); }
-.prompt .host { color: var(--dim); }
-.prompt .cmd { color: var(--fg); font-weight: bold; }
+.prompt .user { color: var(--green); font-weight: bold; }
+.prompt .host { color: var(--mauve); font-weight: bold; }
+.prompt .cmd  { color: var(--text); font-weight: bold; }
 
 .window {
-  background-color: #1d2631;
+  background-color: var(--mantle);
   border: var(--border);
   padding: 20px;
   margin-bottom: 24px;
+  box-shadow: 6px 6px 0 var(--crust);
 }
 
 .window p {
   margin: 8px 0;
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 .window a {
-  color: var(--fg);
+  color: var(--blue);
   text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
-.window a:hover {
-  background-color: var(--fg);
-  color: var(--bg);
+.window a:hover,
+.window a:focus-visible {
+  background-color: var(--blue);
+  color: var(--crust);
+  outline: none;
 }
 
 .quote {
-  margin-top: 16px;
+  margin: 16px 0 0;
   padding-left: 12px;
-  border-left: 2px solid var(--fg);
-  color: #d5e9f6;
+  border-left: 3px solid var(--pink);
+  color: var(--text);
 }
 
 .quote .author {
-  color: var(--dim);
+  color: var(--peach);
 }
